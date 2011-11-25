@@ -1,5 +1,8 @@
 ## 1. 目标
-主要考虑的因素：安全、性能、简便。轻量级 (Lighter may faster). 不要大黑盒NO B3（Big Black Box）. 可定制
+* 主要考虑的因素：安全、性能、简便。
+* 轻量级 (Lighter may faster).
+* 不要大黑盒NO B3（Big Black Box）. 
+* 可定制
 ## 2. 特性
 ### 2.1 安全
 安全是九楼考虑的第一因素。 
