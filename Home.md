@@ -3,6 +3,7 @@
 * 轻量级 (Lighter may faster).
 * 不要大黑盒NO B3（Big Black Box）. 
 * 可定制
+
 ## 2. 特性
 ### 2.1 安全
 安全是九楼考虑的第一因素。 
@@ -17,12 +18,17 @@ http://owasp-esapi-java.googlecode.com/svn/trunk_doc/1.4.4/site/dependencies.htm
 ### 2.3 简便
 
 编码辅助工具类单元测试<br>
+
 ## 3. 实践 
+
 ### 3.1 数据库和CRUD
 
 以下列出的方法使用的sql均可以生成，但建议在生成的sql上进一步优化。<br> 约束：<br> a. （每条）数据都有且仅有一个bigint类型主键（mysql bigint -- java Long）<br> b. （每条）数据都有个uuid char(36)，并建立唯一约束<br> c. 每条数据有且仅有一个last_modified(TIMESTAMP)字段<br>
+
 * 数据insert与唯一标识
+
 add 返回行数 addBatch 返回行数 addAndGetUuid 返回uuid
+
 * 搜索
 
 findByKey findByUuid<br>
@@ -36,9 +42,11 @@ in 属性名_IN 大于等于、小于等于 属性名_FR ，属性名_TO<br>
 其他sql查询条件，均可以使用类似的方式实现 NOT in 属性名_NIN<br>
 
 NULL 属性名_NL NOT null 属性名_NNL<br>
+
 * 更新（update）
 
 updateByKey
+
 * 删除（delete）
 
 deleteByKey
