@@ -13,7 +13,9 @@ URL资源 使用shiro控制所有url资源。
 <br>
 http://owasp-esapi-java.googlecode.com/svn/trunk_doc/1.4.4/site/dependencies.html<br>
 [登录](wiki/login)
-* 验证码
+
+[国际化](wiki/国际化)
+
 ### 2.2 性能
 
 缓存页面静态化搜索使用solr进行搜索，启动时自动建立索引；自动发现表中被更新的数据并增量式重建索引。<br>
