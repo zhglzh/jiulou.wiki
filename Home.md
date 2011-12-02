@@ -12,7 +12,7 @@ URL资源 使用shiro控制所有url资源。
 九楼默认实现了防sql注入工具类，参考：https://www.owasp.org/index.php/ESAPI#tab=Java_EE <h4>2.1.3.2 XSS</h4> 参考http://josephoconnell.com/java/xss-html-filter/的实现。<br>
 <br>
 http://owasp-esapi-java.googlecode.com/svn/trunk_doc/1.4.4/site/dependencies.html<br>
-* [登录](login)
+[登录](wiki/login)
 * 验证码
 ### 2.2 性能
 
